@@ -26,7 +26,7 @@ private static final HttpClient client = HttpClient.newBuilder()
 // список запущенных процессов
 static List<Process> processes = new ArrayList<>();
 
-void main(String[] args) {
+void main() {
     System.out.println("выберите действие:");
     System.out.println(" 1 - скачать все картинки\n 2 - скачать первую картинку\n 3 - скачать вторую картинку \n 4 - скачать третью картинку\"");
     System.out.println("картинки сохранятся в:" +IMAGES);
@@ -172,7 +172,7 @@ static void showInfo() {
     for (int i = 0; i < processes.size(); i++) {
         Process process = processes.get(i);
 
-        System.out.println("процесс " +(i + 1));
+        System.out.println("процесс " +( i + 1));
         System.out.println("PID:" + process.pid());
         System.out.println("активен:" +process.isAlive());
         System.out.println();
